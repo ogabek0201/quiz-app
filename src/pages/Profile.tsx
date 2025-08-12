@@ -1,4 +1,4 @@
-import {userData} from "../data/fakeData";
+import {balanceData, userData} from "../data/fakeData";
 
 export default function Profile() {
     return (
@@ -11,7 +11,7 @@ export default function Profile() {
                 />
                 <div>
                     <h1 className="text-2xl font-bold">{userData.name}</h1>
-                    <p className="text-gray-600">Тариф: <b>{userData.tariff}</b></p>
+                    <p className="text-gray-600">Тариф: <b>{balanceData.tariff.name}</b></p>
                 </div>
             </section>
 
@@ -30,7 +30,7 @@ export default function Profile() {
                 </div>
                 <div className="rounded-xl border p-4 bg-white">
                     <div className="text-xs text-gray-500">Баланс</div>
-                    <div className="text-xl font-semibold">{userData.balance}₽</div>
+                    <div className="text-xl font-semibold">{balanceData.currentBalance+balanceData.currency}</div>
                 </div>
             </section>
 
